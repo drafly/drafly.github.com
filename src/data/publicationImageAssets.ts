@@ -6,6 +6,7 @@ import afenetCover from "../../public/papers-figures/afenet-cover.png";
 import sfdPolypCover from "../../public/papers-figures/sfd-polyp-cover.png";
 import sfdPolypFramework from "../../public/papers-figures/sfd-polyp-framework.png";
 import sfdPolypComparison from "../../public/papers-figures/sfd-polyp-comparison.png";
+import corawNetCover from "../../public/papers-figures/coraw-net-cover.png";
 import fulnetCover from "../../public/papers-figures/fulnet-cover.jpg";
 import fulnetResults from "../../public/papers-figures/fulnet-results.jpg";
 import decouplenetCover from "../../public/papers-figures/decouplenet-cover.jpg";
@@ -37,6 +38,7 @@ export const publicationImageAssets: Record<string, ImageMetadata> = {
   "/papers-figures/sfd-polyp-cover.png": sfdPolypCover,
   "/papers-figures/sfd-polyp-framework.png": sfdPolypFramework,
   "/papers-figures/sfd-polyp-comparison.png": sfdPolypComparison,
+  "/papers-figures/coraw-net-cover.png": corawNetCover,
   "/papers-figures/fulnet-cover.jpg": fulnetCover,
   "/papers-figures/fulnet-results.jpg": fulnetResults,
   "/papers-figures/decouplenet-cover.jpg": decouplenetCover,

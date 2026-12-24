@@ -99,6 +99,34 @@ export const pubCover = (pub: Publication): string | undefined => pub.imageSrc ?
 
 export const publications: Publication[] = [
   {
+    slug: "coraw-net",
+    title: "CoRAW-Net: Collaborative color–texture modeling for low-light RAW image enhancement",
+    authors: "Mengzhen Wang, Yinsu Chen, Longfei Han*, Bing Zhang*",
+    venue: "Signal Processing: Image Communication",
+    year: 2027,
+    imageSrc: "/papers-figures/coraw-net-cover.png",
+    coverRatio: 2.4,
+    description:
+      "CoRAW-Net explicitly models structural texture and chromatic information as complementary attributes, then re-couples them through collaborative cross-attribute fusion for faithful and color-consistent low-light RAW enhancement.",
+    affiliation: "北京工商大学 · 计算机与人工智能学院；合肥综合性国家科学中心人工智能研究院；中国科学院合肥物质科学研究院",
+    abstract:
+      "Low-light RAW image enhancement benefits from the sensor-level radiance preserved in RAW data, but existing methods often treat denoising and color reconstruction as largely separate objectives. This can over-smooth fine structures or introduce chromatic inconsistency. CoRAW-Net reformulates RAW enhancement as collaborative attribute-level representation learning: a shared encoder is specialized into structural texture and chromatic representations, and a collaborative cross-attribute fusion module subsequently re-couples them through distribution calibration, gated interaction, spatial enhancement, and residual aggregation. The network jointly supervises RAW-domain denoising and sRGB reconstruction, preserving complementary structural and chromatic information during RAW-to-sRGB mapping.",
+    results:
+      "On SID-Sony, CoRAW-Net achieved 30.69 dB PSNR, 0.798 SSIM, 0.469 LPIPS, and 4.904 ΔE00. It achieved 31.95 dB/0.9148 SSIM on MCR and 28.76 dB/0.7278 SSIM on SID-Fuji. In zero-shot cross-sensor evaluation on ELD, the model reached 28.67 dB PSNR and 0.842 SSIM without retraining or fine-tuning, exceeding DNF by 0.97 dB PSNR. Ablations show complementary gains from the structure-guided texture branch and collaborative cross-attribute fusion.",
+    paperUrl: "https://doi.org/10.1016/j.image.2026.117826",
+    code: "https://github.com/chenyinsu/CoRAW-Net",
+    doi: "10.1016/j.image.2026.117826",
+    bibtex: `@article{wang2027corawnet,
+  author  = {Wang, Mengzhen and Chen, Yinsu and Han, Longfei and Zhang, Bing},
+  title   = {CoRAW-Net: Collaborative color--texture modeling for low-light {RAW} image enhancement},
+  journal = {Signal Processing: Image Communication},
+  volume  = {151},
+  pages   = {117826},
+  year    = {2027},
+  doi     = {10.1016/j.image.2026.117826}
+}`
+  },
+  {
     slug: "sfd-polyp",
     title: "Learning Diverse and Realistic Polyp Data via Style-Fused Diffusion Models",
     authors: "Longfei Han, Ying Zhai, Haisheng Li*",
